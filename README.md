@@ -1,4 +1,4 @@
-# SGO
+# SGP
 
 *S*earch of *G*entoo *P*ackages
 
